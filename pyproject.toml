@@ -1,0 +1,26 @@
+# Author: RawNuke
+# Copyright (c) 2026 RawNuke. All rights reserved.
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpxlint"
+version = "0.1.0"
+description = "A zero-dependency linter for GPX 1.0 and GPX 1.1 track files"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "RawNuke" }]
+keywords = ["gpx", "lint", "validator", "gps"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Utilities",
+]
+
+[tool.setuptools]
+packages = ["gpxlint"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
